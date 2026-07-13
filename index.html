@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>CSS Selectors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background-color: black;
+        color: white;
+      }
+      .fooding {
+        height: 100px;
+        width: 100px;
+      }
+      .foodcontainner {
+        width: 400px;
+        background-color: green;
+        border-radius: 25px;
+        font-family: sans-serif;
+        font-size: 45px;
+      }
+      .containner {
+        width: 1600px;
+        border: 5px solid red;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+        justify-content: center;
+        align-items: center;
+        padding: 55px;
+      }
+      #heading {
+        width: 850px;
+        font-family: "Google Sans Flex", sans-serif;
+        font-size: 60px;
+        text-align: center;
+        font-weight: 900;
+        background: linear-gradient(
+          90deg,
+          rgba(42, 123, 155, 1) 0%,
+          rgba(49, 134, 152, 1) 7%,
+          rgba(111, 231, 237, 1) 27%,
+          rgba(74, 176, 140, 1) 15%,
+          rgba(87, 199, 133, 1) 25%,
+          rgba(237, 221, 83, 1) 100%
+        );
+        background-clip: text;
+        color: transparent;
+      }
+      .headcontainner {
+        border: 5px solid aqua;
+        display: flex;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="headcontainner"><div id="heading">BEST FOOD ITEMS</div></div>
+    <div class="containner">
+      <div class="foodcontainner">
+        <img
+          class="fooding"
+          src="https://cdn-icons-png.flaticon.com/128/2276/2276931.png"
+          alt=""
+        />
+        <h4>FOOD1</h4>
+        <h5></h5>
+      </div>
+      <div class="foodcontainner">
+        <img
+          class="fooding"
+          src="https://cdn-icons-png.flaticon.com/128/562/562678.png"
+          alt=""
+        />
+        <h4>FOOD2</h4>
+        <h5></h5>
+      </div>
+      <div class="foodcontainner">
+        <img
+          class="fooding"
+          src="https://cdn-icons-png.flaticon.com/128/706/706164.png"
+          alt=""
+        />
+        <h4>FOOD3</h4>
+        <h5></h5>
+      </div>
+      <div class="foodcontainner">
+        <img
+          class="fooding"
+          src="https://cdn-icons-png.flaticon.com/128/4130/4130413.png"
+          alt=""
+        />
+        <h4>FOOD4</h4>
+        <h5></h5>
+      </div>
+      <div class="foodcontainner">
+        <img
+          class="fooding"
+          src="https://cdn-icons-png.flaticon.com/128/2756/2756716.png"
+          alt=""
+        />
+        <h4>FOOD 5</h4>
+        <h5></h5>
+      </div>
+      <div class="foodcontainner">
+        <img
+          class="fooding"
+          src="https://cdn-icons-png.flaticon.com/128/1037/1037762.png"
+          alt=""
+        />
+        <h4>FOOD6</h4>
+        <h5></h5>
+      </div>
+    </div>
+  </body>
+</html>
